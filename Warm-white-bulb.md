@@ -1,30 +1,30 @@
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ZigBeeDevice has been inited  
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ------------------------------------------  
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] Node: aa9e6bed-e620-422b-b7be-4db97ab10585
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Battery: false
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Endpoints: 0
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] -- Clusters:
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- zapp
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- genBasic
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 9 : 5
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 10 : 010100171
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 11 : www.Leedarson.com
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 65533 : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- cid : genBasic
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- sid : attrs
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- zclVersion : 2
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- appVersion : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- stackVersion : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- hwVersion : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- manufacturerName : MLI
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- modelId : ZBT-ColorTemperature
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- dateCode : 20180404-42
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- powerSource : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- appProfileVersion : 0
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- swBuildId : 2.0
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- genIdentify
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 65533 : 1
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- cid : genIdentify
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ------------------------------------------   
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] Node: aa9e6bed-e620-422b-b7be-4db97ab10585  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Battery: false  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Endpoints: 0  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] -- Clusters:  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- zapp  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- genBasic  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 9 : 5  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 10 : 010100171  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 11 : www.Leedarson.com  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 65533 : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- cid : genBasic  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- sid : attrs  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- zclVersion : 2  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- appVersion : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- stackVersion : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- hwVersion : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- manufacturerName : MLI  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- modelId : ZBT-ColorTemperature  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- dateCode : 20180404-42  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- powerSource : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- appProfileVersion : 0  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- swBuildId : 2.0  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] --- genIdentify  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- 65533 : 1  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- cid : genIdentify  
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- sid : attrs
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- identifyTime : 178
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ---- identifyCommissionState : 0
