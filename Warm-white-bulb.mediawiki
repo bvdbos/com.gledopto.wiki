@@ -1,5 +1,5 @@
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ZigBeeDevice has been inited
-2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ------------------------------------------
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ZigBeeDevice has been inited  
+2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] ------------------------------------------  
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] Node: aa9e6bed-e620-422b-b7be-4db97ab10585
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Battery: false
 2019-02-10 16:33:24 [log] [ManagerDrivers] [tint_ww] [0] - Endpoints: 0
