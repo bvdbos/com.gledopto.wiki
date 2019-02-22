@@ -1,1 +1,3 @@
-Welcome to the com.gledopto wiki!
+
+Devices:
+https://github.com/bvdbos/com.gledopto/wiki/Tint-Lights
