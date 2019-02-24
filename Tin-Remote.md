@@ -1,3 +1,5 @@
+Also see https://github.com/Koenkk/zigbee2mqtt/issues/795#issuecomment-462925122  
+
 2019-02-23 22:05:36 [log] [ManagerDrivers] [remote] [0] ZigBeeDevice has been inited  
 2019-02-23 22:05:36 [log] [ManagerDrivers] [remote] [0] ------------------------------------------  
 2019-02-23 22:05:36 [log] [ManagerDrivers] [remote] [0] Node: ae343b34-3aaf-443e-b54c-567dafbee271  
